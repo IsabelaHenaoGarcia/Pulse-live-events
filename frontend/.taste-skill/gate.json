@@ -1,0 +1,2012 @@
+{
+ "start": "2026-11-23T17:47:28.074Z",
+ "round": 1,
+ "idle": 0,
+ "errors": 0,
+ "status": "done",
+ "history": [
+  {
+   "at": "2026-11-23T17:54:10.716Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 50,
+   "round": 1,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-23T18:06:19.901Z",
+   "mode": "done",
+   "status": "done",
+   "reason": "Fase 6 terminada; espero la orden continúa.",
+   "round": 1
+  }
+ ],
+ "max": 3,
+ "marker": {
+  "page": null,
+  "url": "http://127.0.0.1:5174/",
+  "root": null,
+  "kind": "software",
+  "category": "Plataforma de eventos en vivo",
+  "primary": "Continuar al checkout",
+  "rounds": 3,
+  "start": "2026-11-23T17:47:28.074Z",
+  "by": "gate.mjs --start"
+ },
+ "manual": true,
+ "roundKey": "c27bd3bb506d5c3f:da39a3ee",
+ "roundFree": false,
+ "idleFree": false,
+ "blockKey": null,
+ "fp": "c27bd3bb506d5c3f",
+ "page": "http://127.0.0.1:5174/",
+ "found": {
+  "fails": [
+   {
+    "check": "hero-fill",
+    "where": "main#inicio > div.content-wrap > section.page-heading \"Encuentra tu lugar.\"",
+    "msg": "the next section shows on the first screen: it starts at 173px on a 900px screen (the hero ends at 119px)",
+    "fix": "let the hero fill the first screen alone (min-height: 100svh, less above it): nothing of the next section on load",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "hero-fill"
+    ],
+    "wheres": [
+     "main#inicio > div.content-wrap > section.page-heading \"Encuentra tu lugar.\""
+    ]
+   },
+   {
+    "check": "flush",
+    "where": "div.content-wrap > section.page-heading > div:nth-of-type(1) > p \"Elige tus asientos y asegura tu entrada \"",
+    "msg": "its last line sits 0px above the rule on top of section.map-card",
+    "fix": "give the section its padding at the edge where the ground changes (the closing call keeps a clear gap above the footer)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "flush"
+    ],
+    "wheres": [
+     "div.content-wrap > section.page-heading > div:nth-of-type(1) > p \"Elige tus asientos y asegura tu entrada \""
+    ]
+   },
+   {
+    "check": "nav",
+    "where": "main#inicio > header.topbar",
+    "msg": "the nav has no bar, and its pieces sit past the content's edges (1294-1382px against 308-1132px)",
+    "fix": "make the nav one bar from the content's left edge to its right edge, with every link and action inside it",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "nav"
+    ],
+    "wheres": [
+     "main#inicio > header.topbar"
+    ]
+   },
+   {
+    "check": "no-visual",
+    "where": "main#inicio > div.content-wrap > div.map-layout > section.map-card \"Mapa del recinto\"",
+    "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "main#inicio > div.content-wrap > div.map-layout > section.map-card \"Mapa del recinto\""
+    ]
+   },
+   {
+    "check": "button-styles",
+    "where": "(one screen)",
+    "msg": "3 button styles on one screen: soft, fill #293730 (\"Mapa de asientos\"); soft, fill #26382b, outline #1e2d24 (\"P\"); soft, fill #e9ede5 (\"Continuar al checkout\"); the odd one out: \"Continuar al checkout\"",
+    "fix": "one primary and one secondary button: one shape, one height per size, one label size",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "button-styles"
+    ],
+    "wheres": [
+     "(one screen)"
+    ]
+   },
+   {
+    "check": "button-styles",
+    "where": "(the page)",
+    "msg": "3 button styles on the page: soft, fill #293730 x2 (\"Mapa de asientos\"); soft, fill #26382b, outline #1e2d24 x1 (\"P\"); soft, fill #e9ede5 x1 (\"Continuar al checkout\")",
+    "fix": "one primary and one secondary button: one shape, one height per size, one label size",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "button-styles"
+    ],
+    "wheres": [
+     "(the page)"
+    ]
+   },
+   {
+    "check": "cta",
+    "where": "main#inicio > div.notice",
+    "msg": "the hero has no button (the nav's does not count)",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "cta"
+    ],
+    "wheres": [
+     "main#inicio > div.notice"
+    ]
+   },
+   {
+    "check": "cta",
+    "where": "main#inicio > div.content-wrap > section.venue-strip \"RECINTO Sala PULSE FECHA Evento de demos\"",
+    "msg": "the last section before the footer ends with no button",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "cta"
+    ],
+    "wheres": [
+     "main#inicio > div.content-wrap > section.venue-strip \"RECINTO Sala PULSE FECHA Evento de demos\""
+    ]
+   },
+   {
+    "check": "copy-headline",
+    "where": "div.content-wrap > section.page-heading > div:nth-of-type(1) > h1 \"Encuentra tu lugar.\"",
+    "msg": "\"Encuentra tu lugar.\" does not name what is sold (plataforma de eventos en vivo, plataforma, eventos, vivo, from flags)",
+    "fix": "put the category noun in the h1 (and who it is for, or where), in 2 to 8 words",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "copy-headline"
+    ],
+    "wheres": [
+     "div.content-wrap > section.page-heading > div:nth-of-type(1) > h1 \"Encuentra tu lugar.\""
+    ]
+   },
+   {
+    "check": "text-contrast",
+    "where": "main#inicio > header.topbar > div.breadcrumb > span:nth-of-type(1) \"Eventos\"",
+    "msg": "a caption, label or muted line in #8a948e on #f8f9f6 reads 2.96:1 (needs 4.5:1)",
+    "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "text-contrast"
+    ],
+    "wheres": [
+     "main#inicio > header.topbar > div.breadcrumb > span:nth-of-type(1) \"Eventos\""
+    ]
+   },
+   {
+    "check": "text-contrast",
+    "where": "main#inicio > header.topbar > div.breadcrumb > span.crumb-slash \"/\"",
+    "msg": "a caption, label or muted line in #bdc4be on #f8f9f6 reads 1.68:1 (needs 4.5:1)",
+    "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "text-contrast"
+    ],
+    "wheres": [
+     "main#inicio > header.topbar > div.breadcrumb > span.crumb-slash \"/\""
+    ]
+   },
+   {
+    "check": "text-contrast",
+    "where": "div.content-wrap > section.page-heading > div:nth-of-type(1) > div.eyebrow \"SELECCIÓN DE ASIENTOS\"",
+    "msg": "a caption, label or muted line in #77827a on #f4f5f1 reads 3.65:1 (needs 4.5:1)",
+    "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "text-contrast"
+    ],
+    "wheres": [
+     "div.content-wrap > section.page-heading > div:nth-of-type(1) > div.eyebrow \"SELECCIÓN DE ASIENTOS\""
+    ]
+   },
+   {
+    "check": "text-contrast",
+    "where": "section.page-heading > div:nth-of-type(1) > h1 > span.heading-period \".\"",
+    "msg": "a caption, label or muted line in #f1785d on #f4f5f1 reads 2.53:1 (needs 3:1)",
+    "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "text-contrast"
+    ],
+    "wheres": [
+     "section.page-heading > div:nth-of-type(1) > h1 > span.heading-period \".\""
+    ]
+   },
+   {
+    "check": "text-contrast",
+    "where": "div.content-wrap > section.page-heading > div:nth-of-type(1) > p \"Elige tus asientos y asegura tu entrada \"",
+    "msg": "a caption, label or muted line in #7b867f on #f4f5f1 reads 3.45:1 (needs 4.5:1)",
+    "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "text-contrast"
+    ],
+    "wheres": [
+     "div.content-wrap > section.page-heading > div:nth-of-type(1) > p \"Elige tus asientos y asegura tu entrada \""
+    ]
+   },
+   {
+    "check": "text-contrast",
+    "where": "section.page-heading > div.event-chip > span:nth-of-type(2) > em \"Sala PULSE\"",
+    "msg": "a caption, label or muted line in #818d85 on #ffffff reads 3.45:1 (needs 4.5:1)",
+    "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "text-contrast"
+    ],
+    "wheres": [
+     "section.page-heading > div.event-chip > span:nth-of-type(2) > em \"Sala PULSE\""
+    ]
+   },
+   {
+    "check": "text-contrast",
+    "where": "section.map-card > div.map-card-head > div.available-note > span \"asientos disponibles\"",
+    "msg": "a caption, label or muted line in #748078 on #ffffff reads 4.12:1 (needs 4.5:1)",
+    "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "text-contrast"
+    ],
+    "wheres": [
+     "section.map-card > div.map-card-head > div.available-note > span \"asientos disponibles\""
+    ]
+   },
+   {
+    "check": "text-contrast",
+    "where": "div.map-layout > section.map-card > div.map-toolbar > span.map-zoom \"− +\"",
+    "msg": "a caption, label or muted line in #9aa39d on #ffffff reads 2.59:1 (needs 4.5:1)",
+    "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "text-contrast"
+    ],
+    "wheres": [
+     "div.map-layout > section.map-card > div.map-toolbar > span.map-zoom \"− +\""
+    ]
+   },
+   {
+    "check": "text-contrast",
+    "where": "div.venue-map > section.seat-zone.zone-box > div.zone-heading > span \"US$ 500\"",
+    "msg": "a caption, label or muted line in #849088 on #f8faf3 reads 3.16:1 (needs 4.5:1)",
+    "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "text-contrast"
+    ],
+    "wheres": [
+     "div.venue-map > section.seat-zone.zone-box > div.zone-heading > span \"US$ 500\""
+    ]
+   },
+   {
+    "check": "text-contrast",
+    "where": "div.venue-map > section.seat-zone.zone-vip > div.zone-heading > span \"US$ 250\"",
+    "msg": "a caption, label or muted line in #849088 on #fbfcfa reads 3.23:1 (needs 4.5:1); 2 like it, like \"US$ 100\"",
+    "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "text-contrast"
+    ],
+    "wheres": [
+     "div.venue-map > section.seat-zone.zone-vip > div.zone-heading > span \"US$ 250\""
+    ]
+   },
+   {
+    "check": "text-contrast",
+    "where": "aside.selection-card > div.selection-head > div > p \"0 asientos\"",
+    "msg": "a caption, label or muted line in #8a948d on #ffffff reads 3.13:1 (needs 4.5:1)",
+    "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "text-contrast"
+    ],
+    "wheres": [
+     "aside.selection-card > div.selection-head > div > p \"0 asientos\""
+    ]
+   },
+   {
+    "check": "text-contrast",
+    "where": "aside.selection-card > div.selected-list > div.selection-empty > p \"Toca un asiento disponible para agregarl\"",
+    "msg": "a caption, label or muted line in #8b958e on #ffffff reads 3.09:1 (needs 4.5:1)",
+    "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "text-contrast"
+    ],
+    "wheres": [
+     "aside.selection-card > div.selected-list > div.selection-empty > p \"Toca un asiento disponible para agregarl\""
+    ]
+   },
+   {
+    "check": "text-contrast",
+    "where": "div.map-layout > aside.selection-card > div.secure-note > span \"Pago protegido y confirmación inmediata\"",
+    "msg": "a caption, label or muted line in #87928a on #ffffff reads 3.23:1 (needs 4.5:1)",
+    "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "text-contrast"
+    ],
+    "wheres": [
+     "div.map-layout > aside.selection-card > div.secure-note > span \"Pago protegido y confirmación inmediata\""
+    ]
+   },
+   {
+    "check": "text-contrast",
+    "where": "div.map-layout > aside.selection-card > div.selection-help > span \"¿Necesitas ayuda?\"",
+    "msg": "a caption, label or muted line in #8c968f on #ffffff reads 3.05:1 (needs 4.5:1)",
+    "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "text-contrast"
+    ],
+    "wheres": [
+     "div.map-layout > aside.selection-card > div.selection-help > span \"¿Necesitas ayuda?\""
+    ]
+   },
+   {
+    "check": "text-contrast",
+    "where": "div.map-layout > section.map-card > div.map-legend > span:nth-of-type(1) \"Disponible\"",
+    "msg": "a caption, label or muted line in #727e76 on #ffffff reads 4.23:1 (needs 4.5:1); 4 like it, like \"Tu selección\", \"Retenido\", \"Vendido\"",
+    "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "text-contrast"
+    ],
+    "wheres": [
+     "div.map-layout > section.map-card > div.map-legend > span:nth-of-type(1) \"Disponible\""
+    ]
+   },
+   {
+    "check": "text-contrast",
+    "where": "div.content-wrap > div.map-layout > section.map-card > div.demo-footnote \"Estás explorando datos simulados. La sel\"",
+    "msg": "a caption, label or muted line in #7d8d78 on #f9fbf5 reads 3.38:1 (needs 4.5:1)",
+    "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "text-contrast"
+    ],
+    "wheres": [
+     "div.content-wrap > div.map-layout > section.map-card > div.demo-footnote \"Estás explorando datos simulados. La sel\""
+    ]
+   },
+   {
+    "check": "text-contrast",
+    "where": "main#inicio > footer.app-footer > span:nth-of-type(1) \"© PULSE · Plataforma de eventos en vivo\"",
+    "msg": "a caption, label or muted line in #99a39c on #f7f8f5 reads 2.44:1 (needs 4.5:1); 2 like it, like \"Las entradas se actual\"",
+    "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "text-contrast"
+    ],
+    "wheres": [
+     "main#inicio > footer.app-footer > span:nth-of-type(1) \"© PULSE · Plataforma de eventos en vivo\""
+    ]
+   },
+   {
+    "check": "section-gaps",
+    "where": "main#inicio > div.content-wrap > div.map-layout > aside.selection-card / main#inicio > div.content-wrap > section.venue-strip",
+    "msg": "276px between these sections, +239% against the median 82px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-gaps"
+    ],
+    "wheres": [
+     "main#inicio > div.content-wrap > div.map-layout > aside.selection-card / main#inicio > div.content-wrap > section.venue-strip"
+    ]
+   },
+   {
+    "check": "focus-visible",
+    "where": "main#inicio > header.topbar > div.topbar-actions:nth-of-type(2) > button.icon-button:nth-of-type(1) \"Abrir ayuda\"",
+    "msg": "Tab stop 6, button \"Abrir ayuda\": its focus change is faint: 2.57:1 against the ground, 3:1 needed",
+    "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "focus-visible"
+    ],
+    "wheres": [
+     "main#inicio > header.topbar > div.topbar-actions:nth-of-type(2) > button.icon-button:nth-of-type(1) \"Abrir ayuda\""
+    ]
+   },
+   {
+    "check": "focus-visible",
+    "where": "main#inicio > header.topbar > div.topbar-actions:nth-of-type(2) > button.top-avatar:nth-of-type(2) \"Iniciar sesión\"",
+    "msg": "Tab stop 7, button \"Iniciar sesión\": its focus change is faint: 2.57:1 against the ground, 3:1 needed",
+    "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "focus-visible"
+    ],
+    "wheres": [
+     "main#inicio > header.topbar > div.topbar-actions:nth-of-type(2) > button.top-avatar:nth-of-type(2) \"Iniciar sesión\""
+    ]
+   },
+   {
+    "check": "focus-visible",
+    "where": "main#inicio > div.notice:nth-of-type(1) > button \"Cerrar aviso\"",
+    "msg": "Tab stop 8, button \"Cerrar aviso\": its focus change is faint: 2.57:1 against the ground, 3:1 needed",
+    "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "focus-visible"
+    ],
+    "wheres": [
+     "main#inicio > div.notice:nth-of-type(1) > button \"Cerrar aviso\""
+    ]
+   },
+   {
+    "check": "focus-visible",
+    "where": "div.seat-rows:nth-of-type(2) > div.seat-row:nth-of-type(3) > div.seat-line > button.seat.available:nth-of-type(1) \"Pista, fila 3, asiento 1\"",
+    "msg": "Tab stop 9, button \"Pista, fila 3, asiento 1\": its focus change is faint: 2.65:1 against the ground, 3:1 needed",
+    "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "focus-visible"
+    ],
+    "wheres": [
+     "div.seat-rows:nth-of-type(2) > div.seat-row:nth-of-type(3) > div.seat-line > button.seat.available:nth-of-type(1) \"Pista, fila 3, asiento 1\""
+    ]
+   },
+   {
+    "check": "moment-none",
+    "where": "(the page)",
+    "msg": "a software page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+    "fix": "deal one (moments.mjs pick --page software) and mount it in its own section",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "moment-none"
+    ],
+    "wheres": [
+     "(the page)"
+    ]
+   },
+   {
+    "check": "hero-screen",
+    "where": "main#inicio > header.topbar \"Eventos/Mapa de asientos Modo demostraci\"",
+    "msg": "the hero ends at 70px on a 900px screen, 830px above the fold: it ends at the fold, 1px either way (SR-1)",
+    "fix": "make the hero exactly one screen (height: 100svh, its content fitted inside), never taller or shorter",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "hero-screen"
+    ],
+    "wheres": [
+     "main#inicio > header.topbar \"Eventos/Mapa de asientos Modo demostraci\""
+    ]
+   },
+   {
+    "check": "hero-screen",
+    "where": "main#inicio > div.notice \"No se pudo conectar con la API. La demos\"",
+    "msg": "830px of the next section shows on the first screen (from 70px on a 900px screen): nothing below the hero shows at load (SR-1)",
+    "fix": "end the hero at the fold so nothing of the next section shows at load (hero height: 100svh)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "hero-screen"
+    ],
+    "wheres": [
+     "main#inicio > div.notice \"No se pudo conectar con la API. La demos\""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "main#inicio > div.notice \"No se pudo conectar con la API. La demos\"",
+    "msg": "the section is 49px tall (0.1 screens), 851px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+    "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height"
+    ],
+    "wheres": [
+     "main#inicio > div.notice \"No se pudo conectar con la API. La demos\"",
+     "main#inicio > footer.app-footer \"© PULSE · Plataforma de eventos en vivoL\"",
+     "main#inicio > div.content-wrap \"SELECCIÓN DE ASIENTOSEncuentra tu lugar.\""
+    ]
+   },
+   {
+    "check": "one-section",
+    "where": "main#inicio > footer.app-footer \"© PULSE · Plataforma de eventos en vivoL\"",
+    "msg": "the screen at scroll 311px (the top of section 4) shows 55px of section 4 beside section 3: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+    "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-section"
+    ],
+    "wheres": [
+     "main#inicio > footer.app-footer \"© PULSE · Plataforma de eventos en vivoL\"",
+     "main#inicio > div.notice \"No se pudo conectar con la API. La demos\"",
+     "main#inicio > header.topbar \"Eventos/Mapa de asientos Modo demostraci\"",
+     "main#inicio > div.content-wrap \"SELECCIÓN DE ASIENTOSEncuentra tu lugar.\""
+    ]
+   },
+   {
+    "check": "one-heading",
+    "where": "aside.selection-card > div.selection-head > div > h2 \"Tu selección\"",
+    "msg": "the section holds 2 h2 headings: one per section, first in its .wrap (SR-5)",
+    "fix": "give each section one h2, first in its .wrap, and the hero only its h1",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-heading"
+    ],
+    "wheres": [
+     "aside.selection-card > div.selection-head > div > h2 \"Tu selección\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "main#inicio > header.topbar \"Eventos/Mapa de asientos Modo demostraci\"",
+    "msg": "the content of section 1 runs 308px from the left and 58px from the right (read from its outermost blocks: no .wrap): 308 and 58px are not one margin; the margin is 64-120px at 1440px (one container, equal margins, 2px either way) (SR-6)",
+    "fix": "use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "main#inicio > header.topbar \"Eventos/Mapa de asientos Modo demostraci\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "main#inicio > div.content-wrap \"SELECCIÓN DE ASIENTOSEncuentra tu lugar.\"",
+    "msg": "the content of section 3 runs 308px from the left and 58px from the right (read from its outermost blocks: no .wrap): 308 and 58px are not one margin; the margin is 64-120px at 1440px (one container, equal margins, 2px either way) (SR-6)",
+    "fix": "use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "main#inicio > div.content-wrap \"SELECCIÓN DE ASIENTOSEncuentra tu lugar.\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "main#inicio > footer.app-footer \"© PULSE · Plataforma de eventos en vivoL\"",
+    "msg": "the content of section 4 runs 308px from the left and 58px from the right (read from its outermost blocks: no .wrap): 308 and 58px are not one margin; the margin is 64-120px at 1440px (one container, equal margins, 2px either way) (and 1 more like it: \"No se pudo conectar con \") (SR-6)",
+    "fix": "use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "main#inicio > footer.app-footer \"© PULSE · Plataforma de eventos en vivoL\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "div#root \"PULSEESPACIO DE TRABAJOMapa de asientosC\"",
+    "msg": "a <div> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+    "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "div#root \"PULSEESPACIO DE TRABAJOMapa de asientosC\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "main#inicio > div.notice > button \"Cerrar aviso\"",
+    "msg": "\"Cerrar aviso\" runs 1400-1425px, outside the container lines of section 2 at 265-1390px: full width is for background layers and grounds only (SR-6)",
+    "fix": "keep it inside the container lines (.wrap): full width is for background layers and grounds only",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "main#inicio > div.notice > button \"Cerrar aviso\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "div.content-wrap > section.venue-strip > div:nth-of-type(2) > small \"RECINTO\"",
+    "msg": "2 text blocks start on a left line at x 376, 68px from the container's left: text starts on the container's left, or on one split line (x 765, 857, 949) (also \"Sala PULSE\") (SR-6)",
+    "fix": "start the text on the container's left, or on the one split line every split shares",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "div.content-wrap > section.venue-strip > div:nth-of-type(2) > small \"RECINTO\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "section.map-card > div.map-card-head > div:nth-of-type(1) > h2 \"Mapa del recinto\"",
+    "msg": "the h2 starts 22px right of the container's left: every h1 and h2 starts on it, 2px either way (and 1 more like it: \"Tu selección\") (SR-6)",
+    "fix": "start the text on the container's left, or on the one split line every split shares",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "section.map-card > div.map-card-head > div:nth-of-type(1) > h2 \"Mapa del recinto\""
+    ]
+   },
+   {
+    "check": "row-lines",
+    "where": "main#inicio > div.content-wrap > div.map-layout \"VISTA SIMULADAMapa del recinto20asientos\"",
+    "msg": "a row of 2 items: its items are 723/388px tall, not one height (2px either way) (SR-7)",
+    "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "row-lines"
+    ],
+    "wheres": [
+     "main#inicio > div.content-wrap > div.map-layout \"VISTA SIMULADAMapa del recinto20asientos\""
+    ]
+   },
+   {
+    "check": "row-lines",
+    "where": "main#inicio > div.notice > button \"Cerrar aviso\"",
+    "msg": "\"Cerrar aviso\" ends at 1425px, past the container's right line at 1390px (SR-7)",
+    "fix": "end it at the container's right line",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "row-lines"
+    ],
+    "wheres": [
+     "main#inicio > div.notice > button \"Cerrar aviso\""
+    ]
+   },
+   {
+    "check": "flush",
+    "where": "main#inicio > div.content-wrap > section.page-heading > div.event-chip \"EVENTO SELECCIONADO Ritmo de ciudad Sala\"",
+    "msg": "its last line sits 0px above the lower edge of section.page-heading, where the ground changes to section.map-card",
+    "fix": "give the section its padding at the edge where the ground changes (the closing call keeps a clear gap above the footer)",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "flush"
+    ],
+    "wheres": [
+     "main#inicio > div.content-wrap > section.page-heading > div.event-chip \"EVENTO SELECCIONADO Ritmo de ciudad Sala\""
+    ]
+   },
+   {
+    "check": "tap-size",
+    "where": "main#inicio > div.content-wrap > section.venue-strip > button.text-button \"Ver otro evento\"",
+    "msg": "a 287x14px tap target: 0px from the next one (\"Mapa de asientos\"), so a thumb lands on the wrong one",
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "tap-size"
+    ],
+    "wheres": [
+     "main#inicio > div.content-wrap > section.venue-strip > button.text-button \"Ver otro evento\""
+    ]
+   },
+   {
+    "check": "no-visual",
+    "where": "main#inicio > div.content-wrap > div.map-layout > aside.selection-card \"Tu selección\"",
+    "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "main#inicio > div.content-wrap > div.map-layout > aside.selection-card \"Tu selección\""
+    ]
+   },
+   {
+    "check": "container",
+    "where": "page",
+    "msg": "no .wrap",
+    "fix": "put the content in one .wrap",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "container"
+    ],
+    "wheres": [
+     "page"
+    ]
+   }
+  ],
+  "warns": [
+   {
+    "check": "assets",
+    "where": "(the page)",
+    "msg": "the data file http://localhost:3000/events did not load (ERR_CONNECTION_REFUSED): the connection dropped, a network blip and not the page; run the check again",
+    "fix": "fix the path, or remove the reference",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "flush",
+    "where": "main#inicio > div.notice > span \"No se pudo conectar con la API. La demos\"",
+    "msg": "its last line sits 17px above the lower edge of div.notice, where the ground changes to section.page-heading",
+    "fix": "give the section its padding at the edge where the ground changes (the closing call keeps a clear gap above the footer)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "flush",
+    "where": "section.map-card > div.map-card-head > div:nth-of-type(1) > span.live-label \"VISTA SIMULADA\"",
+    "msg": "its first line sits 28px under the top edge of section.map-card, where the ground changes",
+    "fix": "give the section its padding at the edge where the ground changes (the closing call keeps a clear gap above the footer)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "flush",
+    "where": "div.content-wrap > div.map-layout > section.map-card > div.demo-footnote \"Estás explorando datos simulados. La sel\"",
+    "msg": "its last line sits 12px above the lower edge of section.map-card, where the ground changes to aside.selection-card",
+    "fix": "give the section its padding at the edge where the ground changes (the closing call keeps a clear gap above the footer)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "flush",
+    "where": "aside.selection-card > div.selection-head > div > h2 \"Tu selección\"",
+    "msg": "its first line sits 19px under the top edge of aside.selection-card, where the ground changes",
+    "fix": "give the section its padding at the edge where the ground changes (the closing call keeps a clear gap above the footer)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "flush",
+    "where": "div.map-layout > aside.selection-card > div.selection-help > span \"¿Necesitas ayuda?\"",
+    "msg": "its last line sits 16px above the rule on top of section.venue-strip",
+    "fix": "give the section its padding at the edge where the ground changes (the closing call keeps a clear gap above the footer)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "flush",
+    "where": "main#inicio > div.content-wrap > section.venue-strip > div.venue-strip-icon",
+    "msg": "its last line sits 18px above the lower edge of section.venue-strip, where the ground changes to the footer",
+    "fix": "give the section its padding at the edge where the ground changes (the closing call keeps a clear gap above the footer)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-headings",
+    "where": "aside.selection-card > div.selection-head > div > h2 \"Tu selección\"",
+    "msg": "\"Tu selección\" names no product, part, place or section (the one brand line a page may have)",
+    "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-buttons",
+    "where": "div.app-shell > aside.sidebar > nav.side-nav > button.nav-item.active \"Mapa de asientos\"",
+    "msg": "\"Mapa de asientos\" does not start with a verb (book, buy, try, start, get, see...) (and 3 more like it: \"P Tu cuenta Iniciar sesi\", \"P\", \"Continuar al checkout\")",
+    "fix": "label buttons with a verb and what the visitor gets (\"Book a room\", \"Start free trial\")",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-actions",
+    "where": "(the page)",
+    "msg": "the main action \"Continuar al checkout\" does not read word for word the same in the nav or hero and the closing section",
+    "fix": "few actions, one wording: at most 2 in the hero, the main action word for word in nav, hero and close",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "heading-scale",
+    "where": "section.map-card > div.map-card-head > div:nth-of-type(1) > h2 \"Mapa del recinto\"",
+    "msg": "h2 headings in 2 sizes, 14px (\"Tu selección\") to 17px (x1.21)",
+    "fix": "size headings by level: the h1 largest, one size per level, each level below the one above",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "off-grid",
+    "where": "aside.selection-card > div.selection-head > div > h2 \"Tu selección\"",
+    "msg": "the section's heading starts at 1135px, 827px off the page margin (308px), and no other section starts there (inside a held section or scroll scene, whose motion --quick does not check)",
+    "fix": "move it onto the page margin, or the column edge its section uses",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "main#inicio > div.content-wrap > section.page-heading / main#inicio > div.content-wrap > div.map-layout > section.map-card",
+    "msg": "54px between these sections, -34% against the median 82px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "main#inicio > div.content-wrap > div.map-layout > section.map-card / main#inicio > div.content-wrap > div.map-layout > aside.selection-card",
+    "msg": "the sections overlap by 580px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "label-centre",
+    "where": "div.app-shell > aside.sidebar > nav.side-nav > button.nav-item.active \"Mapa de asientos\"",
+    "msg": "its label sits 63px off-centre (11px of room at the left, 74px at the right)",
+    "fix": "centre the label in its button, or fill the empty side with an icon",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "button-contrast",
+    "where": "div.app-shell > aside.sidebar > div.sidebar-bottom > button.profile-button \"P Tu cuenta Iniciar sesión\"",
+    "msg": "the button \"P Tu cuenta Iniciar sesión\" (#233029) stands only 1.19:1 off the ground around it: it reads as part of the ground, or as switched off",
+    "fix": "give the button a fill that stands at least 1.5:1 off what is around it, or an outline in the ink",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "button-contrast",
+    "where": "div.content-wrap > div.map-layout > aside.selection-card > button.btn.btn-primary \"Continuar al checkout\"",
+    "msg": "the button \"Continuar al checkout\" (#e9ede5) stands only 1.18:1 off the ground around it: it reads as part of the ground, or as switched off (inside a held section or scroll scene, whose motion --quick does not check)",
+    "fix": "give the button a fill that stands at least 1.5:1 off what is around it, or an outline in the ink",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "one-screen",
+    "where": "main#inicio > div.content-wrap > div.map-layout > section.map-card \"Mapa del recinto\"",
+    "msg": "1 section is shorter than the screen, so the next one's heading or picture shows with it: \"Mapa del recinto\" is 723px of the 830px under the nav, and \"Tu selección\" shows below it",
+    "fix": "give each section the screen (min-height: 100svh less the nav, its content centred), or join two short ones into one",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "font-load",
+    "where": "div.content-wrap > section.page-heading > div:nth-of-type(1) > h1 \"Aptos\"",
+    "msg": "\"Aptos\" is asked for by the h1, the h2s and the body text but never loaded (no font link or @font-face loads it): it shows in its fallback",
+    "fix": "load every family the type asks for: name it in the font link as start.mjs prints it, spelt as Google Fonts spells it, or ask for a family the page loads",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "skip-link",
+    "where": "div#root > div.app-shell > aside.sidebar > a.brand \"PULSE, inicio\"",
+    "msg": "the first Tab stop is \"PULSE, inicio\", not a skip link: a keyboard user tabs through the whole nav on every visit",
+    "fix": "add the starter's skip link as the header's first child: <a class=\"skip-link\" href=\"#top\">Skip to content</a>",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "share-meta",
+    "where": "head",
+    "msg": "the head lacks og:title, og:description, og:image, twitter:card, an icon: a shared link shows no picture or title of its own",
+    "fix": "copy the head block of starter.html: og tags, twitter:card, the icon and theme-color (references/system.md, Head)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-air",
+    "where": "main#inicio > div.notice / main#inicio > div.content-wrap",
+    "msg": "66px of air between the content of these two sections: 128-480px (64-600px WARN) (SR-3)",
+    "fix": "keep 128-480px of air between the content of neighbouring sections (112-420px on a phone): the sections' padding (--padt, --padb)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-air",
+    "where": "main#inicio > div.notice \"No se pudo conectar con la API. La demos\"",
+    "msg": "the content fills 51% of the section's height (25 of 49px): 55% or more (40% WARN) (SR-3)",
+    "fix": "fill the section to 55%: more content, a picture or a background layer, or merge it into the section above as its last block",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "one-section",
+    "where": "main#inicio > header.topbar \"Eventos/Mapa de asientos Modo demostraci\"",
+    "msg": "the screen at scroll 0px (stride 0) shows 70px of section 1 and the content of 3 sections, over 24px each beside section 3: a screen shows one section (another may peek 8px, 24px WARN) (it sits in a part held on screen as the page scrolls: told as a WARN) (SR-4)",
+    "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "flush",
+    "where": "main#inicio > div.content-wrap > section.venue-strip > button.text-button \"Ver otro evento\"",
+    "msg": "its button sits 13px above the lower edge of section.venue-strip, where the ground changes to the footer",
+    "fix": "give the section its padding at the edge where the ground changes (the closing call keeps a clear gap above the footer)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "tap-size",
+    "where": "main#inicio > header.topbar > div.topbar-actions > button.top-avatar \"P\"",
+    "msg": "a 31x31px tap target: under the 44px a phone needs",
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+    "widths": [
+     390,
+     320
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "tap-size",
+    "where": "main#inicio > div.notice > button",
+    "msg": "a 25x25px tap target: under the 44px a phone needs",
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+    "widths": [
+     390,
+     320
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "tap-size",
+    "where": "div.seat-rows > div.seat-row:nth-of-type(3) > div.seat-line > button.seat.available:nth-of-type(1)",
+    "msg": "a 32x32px tap target (and 19 more like it on this screen): under the 44px a phone needs",
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+    "widths": [
+     390,
+     320
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "tap-size",
+    "where": "div.map-layout > aside.selection-card > div.selection-help > a \"Habla con soporte\"",
+    "msg": "a 78x12px tap target: under the 44px a phone needs",
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+    "widths": [
+     390,
+     320
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "tap-size",
+    "where": "main#inicio > div.content-wrap > section.venue-strip > button.text-button \"Ver otro evento\"",
+    "msg": "a 217x14px tap target: under the 44px a phone needs",
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+    "widths": [
+     320
+    ],
+    "from": "consistency"
+   }
+  ],
+  "crashed": [],
+  "seconds": {
+   "consistency": 79,
+   "layout": 14
+  }
+ },
+ "open": [
+  {
+   "check": "hero-fill",
+   "where": "main#inicio > div.content-wrap > section.page-heading \"Encuentra tu lugar.\"",
+   "msg": "the next section shows on the first screen: it starts at 173px on a 900px screen (the hero ends at 119px)",
+   "fix": "let the hero fill the first screen alone (min-height: 100svh, less above it): nothing of the next section on load",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "hero-fill"
+   ],
+   "wheres": [
+    "main#inicio > div.content-wrap > section.page-heading \"Encuentra tu lugar.\""
+   ]
+  },
+  {
+   "check": "flush",
+   "where": "div.content-wrap > section.page-heading > div:nth-of-type(1) > p \"Elige tus asientos y asegura tu entrada \"",
+   "msg": "its last line sits 0px above the rule on top of section.map-card",
+   "fix": "give the section its padding at the edge where the ground changes (the closing call keeps a clear gap above the footer)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "flush"
+   ],
+   "wheres": [
+    "div.content-wrap > section.page-heading > div:nth-of-type(1) > p \"Elige tus asientos y asegura tu entrada \""
+   ]
+  },
+  {
+   "check": "nav",
+   "where": "main#inicio > header.topbar",
+   "msg": "the nav has no bar, and its pieces sit past the content's edges (1294-1382px against 308-1132px)",
+   "fix": "make the nav one bar from the content's left edge to its right edge, with every link and action inside it",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "nav"
+   ],
+   "wheres": [
+    "main#inicio > header.topbar"
+   ]
+  },
+  {
+   "check": "no-visual",
+   "where": "main#inicio > div.content-wrap > div.map-layout > section.map-card \"Mapa del recinto\"",
+   "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "no-visual"
+   ],
+   "wheres": [
+    "main#inicio > div.content-wrap > div.map-layout > section.map-card \"Mapa del recinto\""
+   ]
+  },
+  {
+   "check": "button-styles",
+   "where": "(one screen)",
+   "msg": "3 button styles on one screen: soft, fill #293730 (\"Mapa de asientos\"); soft, fill #26382b, outline #1e2d24 (\"P\"); soft, fill #e9ede5 (\"Continuar al checkout\"); the odd one out: \"Continuar al checkout\"",
+   "fix": "one primary and one secondary button: one shape, one height per size, one label size",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "button-styles"
+   ],
+   "wheres": [
+    "(one screen)"
+   ]
+  },
+  {
+   "check": "button-styles",
+   "where": "(the page)",
+   "msg": "3 button styles on the page: soft, fill #293730 x2 (\"Mapa de asientos\"); soft, fill #26382b, outline #1e2d24 x1 (\"P\"); soft, fill #e9ede5 x1 (\"Continuar al checkout\")",
+   "fix": "one primary and one secondary button: one shape, one height per size, one label size",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "button-styles"
+   ],
+   "wheres": [
+    "(the page)"
+   ]
+  },
+  {
+   "check": "cta",
+   "where": "main#inicio > div.notice",
+   "msg": "the hero has no button (the nav's does not count)",
+   "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "cta"
+   ],
+   "wheres": [
+    "main#inicio > div.notice"
+   ]
+  },
+  {
+   "check": "cta",
+   "where": "main#inicio > div.content-wrap > section.venue-strip \"RECINTO Sala PULSE FECHA Evento de demos\"",
+   "msg": "the last section before the footer ends with no button",
+   "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "cta"
+   ],
+   "wheres": [
+    "main#inicio > div.content-wrap > section.venue-strip \"RECINTO Sala PULSE FECHA Evento de demos\""
+   ]
+  },
+  {
+   "check": "copy-headline",
+   "where": "div.content-wrap > section.page-heading > div:nth-of-type(1) > h1 \"Encuentra tu lugar.\"",
+   "msg": "\"Encuentra tu lugar.\" does not name what is sold (plataforma de eventos en vivo, plataforma, eventos, vivo, from flags)",
+   "fix": "put the category noun in the h1 (and who it is for, or where), in 2 to 8 words",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "copy-headline"
+   ],
+   "wheres": [
+    "div.content-wrap > section.page-heading > div:nth-of-type(1) > h1 \"Encuentra tu lugar.\""
+   ]
+  },
+  {
+   "check": "text-contrast",
+   "where": "main#inicio > header.topbar > div.breadcrumb > span:nth-of-type(1) \"Eventos\"",
+   "msg": "a caption, label or muted line in #8a948e on #f8f9f6 reads 2.96:1 (needs 4.5:1)",
+   "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "text-contrast"
+   ],
+   "wheres": [
+    "main#inicio > header.topbar > div.breadcrumb > span:nth-of-type(1) \"Eventos\""
+   ]
+  },
+  {
+   "check": "text-contrast",
+   "where": "main#inicio > header.topbar > div.breadcrumb > span.crumb-slash \"/\"",
+   "msg": "a caption, label or muted line in #bdc4be on #f8f9f6 reads 1.68:1 (needs 4.5:1)",
+   "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "text-contrast"
+   ],
+   "wheres": [
+    "main#inicio > header.topbar > div.breadcrumb > span.crumb-slash \"/\""
+   ]
+  },
+  {
+   "check": "text-contrast",
+   "where": "div.content-wrap > section.page-heading > div:nth-of-type(1) > div.eyebrow \"SELECCIÓN DE ASIENTOS\"",
+   "msg": "a caption, label or muted line in #77827a on #f4f5f1 reads 3.65:1 (needs 4.5:1)",
+   "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "text-contrast"
+   ],
+   "wheres": [
+    "div.content-wrap > section.page-heading > div:nth-of-type(1) > div.eyebrow \"SELECCIÓN DE ASIENTOS\""
+   ]
+  },
+  {
+   "check": "text-contrast",
+   "where": "section.page-heading > div:nth-of-type(1) > h1 > span.heading-period \".\"",
+   "msg": "a caption, label or muted line in #f1785d on #f4f5f1 reads 2.53:1 (needs 3:1)",
+   "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "text-contrast"
+   ],
+   "wheres": [
+    "section.page-heading > div:nth-of-type(1) > h1 > span.heading-period \".\""
+   ]
+  },
+  {
+   "check": "text-contrast",
+   "where": "div.content-wrap > section.page-heading > div:nth-of-type(1) > p \"Elige tus asientos y asegura tu entrada \"",
+   "msg": "a caption, label or muted line in #7b867f on #f4f5f1 reads 3.45:1 (needs 4.5:1)",
+   "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "text-contrast"
+   ],
+   "wheres": [
+    "div.content-wrap > section.page-heading > div:nth-of-type(1) > p \"Elige tus asientos y asegura tu entrada \""
+   ]
+  },
+  {
+   "check": "text-contrast",
+   "where": "section.page-heading > div.event-chip > span:nth-of-type(2) > em \"Sala PULSE\"",
+   "msg": "a caption, label or muted line in #818d85 on #ffffff reads 3.45:1 (needs 4.5:1)",
+   "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "text-contrast"
+   ],
+   "wheres": [
+    "section.page-heading > div.event-chip > span:nth-of-type(2) > em \"Sala PULSE\""
+   ]
+  },
+  {
+   "check": "text-contrast",
+   "where": "section.map-card > div.map-card-head > div.available-note > span \"asientos disponibles\"",
+   "msg": "a caption, label or muted line in #748078 on #ffffff reads 4.12:1 (needs 4.5:1)",
+   "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "text-contrast"
+   ],
+   "wheres": [
+    "section.map-card > div.map-card-head > div.available-note > span \"asientos disponibles\""
+   ]
+  },
+  {
+   "check": "text-contrast",
+   "where": "div.map-layout > section.map-card > div.map-toolbar > span.map-zoom \"− +\"",
+   "msg": "a caption, label or muted line in #9aa39d on #ffffff reads 2.59:1 (needs 4.5:1)",
+   "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "text-contrast"
+   ],
+   "wheres": [
+    "div.map-layout > section.map-card > div.map-toolbar > span.map-zoom \"− +\""
+   ]
+  },
+  {
+   "check": "text-contrast",
+   "where": "div.venue-map > section.seat-zone.zone-box > div.zone-heading > span \"US$ 500\"",
+   "msg": "a caption, label or muted line in #849088 on #f8faf3 reads 3.16:1 (needs 4.5:1)",
+   "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "text-contrast"
+   ],
+   "wheres": [
+    "div.venue-map > section.seat-zone.zone-box > div.zone-heading > span \"US$ 500\""
+   ]
+  },
+  {
+   "check": "text-contrast",
+   "where": "div.venue-map > section.seat-zone.zone-vip > div.zone-heading > span \"US$ 250\"",
+   "msg": "a caption, label or muted line in #849088 on #fbfcfa reads 3.23:1 (needs 4.5:1); 2 like it, like \"US$ 100\"",
+   "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "text-contrast"
+   ],
+   "wheres": [
+    "div.venue-map > section.seat-zone.zone-vip > div.zone-heading > span \"US$ 250\""
+   ]
+  },
+  {
+   "check": "text-contrast",
+   "where": "aside.selection-card > div.selection-head > div > p \"0 asientos\"",
+   "msg": "a caption, label or muted line in #8a948d on #ffffff reads 3.13:1 (needs 4.5:1)",
+   "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "text-contrast"
+   ],
+   "wheres": [
+    "aside.selection-card > div.selection-head > div > p \"0 asientos\""
+   ]
+  },
+  {
+   "check": "text-contrast",
+   "where": "aside.selection-card > div.selected-list > div.selection-empty > p \"Toca un asiento disponible para agregarl\"",
+   "msg": "a caption, label or muted line in #8b958e on #ffffff reads 3.09:1 (needs 4.5:1)",
+   "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "text-contrast"
+   ],
+   "wheres": [
+    "aside.selection-card > div.selected-list > div.selection-empty > p \"Toca un asiento disponible para agregarl\""
+   ]
+  },
+  {
+   "check": "text-contrast",
+   "where": "div.map-layout > aside.selection-card > div.secure-note > span \"Pago protegido y confirmación inmediata\"",
+   "msg": "a caption, label or muted line in #87928a on #ffffff reads 3.23:1 (needs 4.5:1)",
+   "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "text-contrast"
+   ],
+   "wheres": [
+    "div.map-layout > aside.selection-card > div.secure-note > span \"Pago protegido y confirmación inmediata\""
+   ]
+  },
+  {
+   "check": "text-contrast",
+   "where": "div.map-layout > aside.selection-card > div.selection-help > span \"¿Necesitas ayuda?\"",
+   "msg": "a caption, label or muted line in #8c968f on #ffffff reads 3.05:1 (needs 4.5:1)",
+   "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "text-contrast"
+   ],
+   "wheres": [
+    "div.map-layout > aside.selection-card > div.selection-help > span \"¿Necesitas ayuda?\""
+   ]
+  },
+  {
+   "check": "text-contrast",
+   "where": "div.map-layout > section.map-card > div.map-legend > span:nth-of-type(1) \"Disponible\"",
+   "msg": "a caption, label or muted line in #727e76 on #ffffff reads 4.23:1 (needs 4.5:1); 4 like it, like \"Tu selección\", \"Retenido\", \"Vendido\"",
+   "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "text-contrast"
+   ],
+   "wheres": [
+    "div.map-layout > section.map-card > div.map-legend > span:nth-of-type(1) \"Disponible\""
+   ]
+  },
+  {
+   "check": "text-contrast",
+   "where": "div.content-wrap > div.map-layout > section.map-card > div.demo-footnote \"Estás explorando datos simulados. La sel\"",
+   "msg": "a caption, label or muted line in #7d8d78 on #f9fbf5 reads 3.38:1 (needs 4.5:1)",
+   "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "text-contrast"
+   ],
+   "wheres": [
+    "div.content-wrap > div.map-layout > section.map-card > div.demo-footnote \"Estás explorando datos simulados. La sel\""
+   ]
+  },
+  {
+   "check": "text-contrast",
+   "where": "main#inicio > footer.app-footer > span:nth-of-type(1) \"© PULSE · Plataforma de eventos en vivo\"",
+   "msg": "a caption, label or muted line in #99a39c on #f7f8f5 reads 2.44:1 (needs 4.5:1); 2 like it, like \"Las entradas se actual\"",
+   "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "text-contrast"
+   ],
+   "wheres": [
+    "main#inicio > footer.app-footer > span:nth-of-type(1) \"© PULSE · Plataforma de eventos en vivo\""
+   ]
+  },
+  {
+   "check": "section-gaps",
+   "where": "main#inicio > div.content-wrap > div.map-layout > aside.selection-card / main#inicio > div.content-wrap > section.venue-strip",
+   "msg": "276px between these sections, +239% against the median 82px of gaps at a change of ground",
+   "fix": "use one gap between sections (all within 25% of each other)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-gaps"
+   ],
+   "wheres": [
+    "main#inicio > div.content-wrap > div.map-layout > aside.selection-card / main#inicio > div.content-wrap > section.venue-strip"
+   ]
+  },
+  {
+   "check": "focus-visible",
+   "where": "main#inicio > header.topbar > div.topbar-actions:nth-of-type(2) > button.icon-button:nth-of-type(1) \"Abrir ayuda\"",
+   "msg": "Tab stop 6, button \"Abrir ayuda\": its focus change is faint: 2.57:1 against the ground, 3:1 needed",
+   "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "focus-visible"
+   ],
+   "wheres": [
+    "main#inicio > header.topbar > div.topbar-actions:nth-of-type(2) > button.icon-button:nth-of-type(1) \"Abrir ayuda\""
+   ]
+  },
+  {
+   "check": "focus-visible",
+   "where": "main#inicio > header.topbar > div.topbar-actions:nth-of-type(2) > button.top-avatar:nth-of-type(2) \"Iniciar sesión\"",
+   "msg": "Tab stop 7, button \"Iniciar sesión\": its focus change is faint: 2.57:1 against the ground, 3:1 needed",
+   "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "focus-visible"
+   ],
+   "wheres": [
+    "main#inicio > header.topbar > div.topbar-actions:nth-of-type(2) > button.top-avatar:nth-of-type(2) \"Iniciar sesión\""
+   ]
+  },
+  {
+   "check": "focus-visible",
+   "where": "main#inicio > div.notice:nth-of-type(1) > button \"Cerrar aviso\"",
+   "msg": "Tab stop 8, button \"Cerrar aviso\": its focus change is faint: 2.57:1 against the ground, 3:1 needed",
+   "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "focus-visible"
+   ],
+   "wheres": [
+    "main#inicio > div.notice:nth-of-type(1) > button \"Cerrar aviso\""
+   ]
+  },
+  {
+   "check": "focus-visible",
+   "where": "div.seat-rows:nth-of-type(2) > div.seat-row:nth-of-type(3) > div.seat-line > button.seat.available:nth-of-type(1) \"Pista, fila 3, asiento 1\"",
+   "msg": "Tab stop 9, button \"Pista, fila 3, asiento 1\": its focus change is faint: 2.65:1 against the ground, 3:1 needed",
+   "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "focus-visible"
+   ],
+   "wheres": [
+    "div.seat-rows:nth-of-type(2) > div.seat-row:nth-of-type(3) > div.seat-line > button.seat.available:nth-of-type(1) \"Pista, fila 3, asiento 1\""
+   ]
+  },
+  {
+   "check": "moment-none",
+   "where": "(the page)",
+   "msg": "a software page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+   "fix": "deal one (moments.mjs pick --page software) and mount it in its own section",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "moment-none"
+   ],
+   "wheres": [
+    "(the page)"
+   ]
+  },
+  {
+   "check": "hero-screen",
+   "where": "main#inicio > header.topbar \"Eventos/Mapa de asientos Modo demostraci\"",
+   "msg": "the hero ends at 70px on a 900px screen, 830px above the fold: it ends at the fold, 1px either way (SR-1)",
+   "fix": "make the hero exactly one screen (height: 100svh, its content fitted inside), never taller or shorter",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "hero-screen"
+   ],
+   "wheres": [
+    "main#inicio > header.topbar \"Eventos/Mapa de asientos Modo demostraci\""
+   ]
+  },
+  {
+   "check": "hero-screen",
+   "where": "main#inicio > div.notice \"No se pudo conectar con la API. La demos\"",
+   "msg": "830px of the next section shows on the first screen (from 70px on a 900px screen): nothing below the hero shows at load (SR-1)",
+   "fix": "end the hero at the fold so nothing of the next section shows at load (hero height: 100svh)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "hero-screen"
+   ],
+   "wheres": [
+    "main#inicio > div.notice \"No se pudo conectar con la API. La demos\""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "main#inicio > div.notice \"No se pudo conectar con la API. La demos\"",
+   "msg": "the section is 49px tall (0.1 screens), 851px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+   "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "main#inicio > div.notice \"No se pudo conectar con la API. La demos\"",
+    "main#inicio > footer.app-footer \"© PULSE · Plataforma de eventos en vivoL\"",
+    "main#inicio > div.content-wrap \"SELECCIÓN DE ASIENTOSEncuentra tu lugar.\""
+   ]
+  },
+  {
+   "check": "one-section",
+   "where": "main#inicio > footer.app-footer \"© PULSE · Plataforma de eventos en vivoL\"",
+   "msg": "the screen at scroll 311px (the top of section 4) shows 55px of section 4 beside section 3: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+   "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-section"
+   ],
+   "wheres": [
+    "main#inicio > footer.app-footer \"© PULSE · Plataforma de eventos en vivoL\"",
+    "main#inicio > div.notice \"No se pudo conectar con la API. La demos\"",
+    "main#inicio > header.topbar \"Eventos/Mapa de asientos Modo demostraci\"",
+    "main#inicio > div.content-wrap \"SELECCIÓN DE ASIENTOSEncuentra tu lugar.\""
+   ]
+  },
+  {
+   "check": "one-heading",
+   "where": "aside.selection-card > div.selection-head > div > h2 \"Tu selección\"",
+   "msg": "the section holds 2 h2 headings: one per section, first in its .wrap (SR-5)",
+   "fix": "give each section one h2, first in its .wrap, and the hero only its h1",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-heading"
+   ],
+   "wheres": [
+    "aside.selection-card > div.selection-head > div > h2 \"Tu selección\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "main#inicio > header.topbar \"Eventos/Mapa de asientos Modo demostraci\"",
+   "msg": "the content of section 1 runs 308px from the left and 58px from the right (read from its outermost blocks: no .wrap): 308 and 58px are not one margin; the margin is 64-120px at 1440px (one container, equal margins, 2px either way) (SR-6)",
+   "fix": "use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "main#inicio > header.topbar \"Eventos/Mapa de asientos Modo demostraci\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "main#inicio > div.content-wrap \"SELECCIÓN DE ASIENTOSEncuentra tu lugar.\"",
+   "msg": "the content of section 3 runs 308px from the left and 58px from the right (read from its outermost blocks: no .wrap): 308 and 58px are not one margin; the margin is 64-120px at 1440px (one container, equal margins, 2px either way) (SR-6)",
+   "fix": "use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "main#inicio > div.content-wrap \"SELECCIÓN DE ASIENTOSEncuentra tu lugar.\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "main#inicio > footer.app-footer \"© PULSE · Plataforma de eventos en vivoL\"",
+   "msg": "the content of section 4 runs 308px from the left and 58px from the right (read from its outermost blocks: no .wrap): 308 and 58px are not one margin; the margin is 64-120px at 1440px (one container, equal margins, 2px either way) (and 1 more like it: \"No se pudo conectar con \") (SR-6)",
+   "fix": "use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "main#inicio > footer.app-footer \"© PULSE · Plataforma de eventos en vivoL\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "div#root \"PULSEESPACIO DE TRABAJOMapa de asientosC\"",
+   "msg": "a <div> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+   "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "div#root \"PULSEESPACIO DE TRABAJOMapa de asientosC\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "main#inicio > div.notice > button \"Cerrar aviso\"",
+   "msg": "\"Cerrar aviso\" runs 1400-1425px, outside the container lines of section 2 at 265-1390px: full width is for background layers and grounds only (SR-6)",
+   "fix": "keep it inside the container lines (.wrap): full width is for background layers and grounds only",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "main#inicio > div.notice > button \"Cerrar aviso\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "div.content-wrap > section.venue-strip > div:nth-of-type(2) > small \"RECINTO\"",
+   "msg": "2 text blocks start on a left line at x 376, 68px from the container's left: text starts on the container's left, or on one split line (x 765, 857, 949) (also \"Sala PULSE\") (SR-6)",
+   "fix": "start the text on the container's left, or on the one split line every split shares",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "div.content-wrap > section.venue-strip > div:nth-of-type(2) > small \"RECINTO\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "section.map-card > div.map-card-head > div:nth-of-type(1) > h2 \"Mapa del recinto\"",
+   "msg": "the h2 starts 22px right of the container's left: every h1 and h2 starts on it, 2px either way (and 1 more like it: \"Tu selección\") (SR-6)",
+   "fix": "start the text on the container's left, or on the one split line every split shares",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "section.map-card > div.map-card-head > div:nth-of-type(1) > h2 \"Mapa del recinto\""
+   ]
+  },
+  {
+   "check": "row-lines",
+   "where": "main#inicio > div.content-wrap > div.map-layout \"VISTA SIMULADAMapa del recinto20asientos\"",
+   "msg": "a row of 2 items: its items are 723/388px tall, not one height (2px either way) (SR-7)",
+   "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "row-lines"
+   ],
+   "wheres": [
+    "main#inicio > div.content-wrap > div.map-layout \"VISTA SIMULADAMapa del recinto20asientos\""
+   ]
+  },
+  {
+   "check": "row-lines",
+   "where": "main#inicio > div.notice > button \"Cerrar aviso\"",
+   "msg": "\"Cerrar aviso\" ends at 1425px, past the container's right line at 1390px (SR-7)",
+   "fix": "end it at the container's right line",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "row-lines"
+   ],
+   "wheres": [
+    "main#inicio > div.notice > button \"Cerrar aviso\""
+   ]
+  },
+  {
+   "check": "flush",
+   "where": "main#inicio > div.content-wrap > section.page-heading > div.event-chip \"EVENTO SELECCIONADO Ritmo de ciudad Sala\"",
+   "msg": "its last line sits 0px above the lower edge of section.page-heading, where the ground changes to section.map-card",
+   "fix": "give the section its padding at the edge where the ground changes (the closing call keeps a clear gap above the footer)",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "flush"
+   ],
+   "wheres": [
+    "main#inicio > div.content-wrap > section.page-heading > div.event-chip \"EVENTO SELECCIONADO Ritmo de ciudad Sala\""
+   ]
+  },
+  {
+   "check": "tap-size",
+   "where": "main#inicio > div.content-wrap > section.venue-strip > button.text-button \"Ver otro evento\"",
+   "msg": "a 287x14px tap target: 0px from the next one (\"Mapa de asientos\"), so a thumb lands on the wrong one",
+   "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "tap-size"
+   ],
+   "wheres": [
+    "main#inicio > div.content-wrap > section.venue-strip > button.text-button \"Ver otro evento\""
+   ]
+  },
+  {
+   "check": "no-visual",
+   "where": "main#inicio > div.content-wrap > div.map-layout > aside.selection-card \"Tu selección\"",
+   "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "no-visual"
+   ],
+   "wheres": [
+    "main#inicio > div.content-wrap > div.map-layout > aside.selection-card \"Tu selección\""
+   ]
+  },
+  {
+   "check": "container",
+   "where": "page",
+   "msg": "no .wrap",
+   "fix": "put the content in one .wrap",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "container"
+   ],
+   "wheres": [
+    "page"
+   ]
+  }
+ ],
+ "waived": [],
+ "warnCount": 30,
+ "at": "2026-11-23T18:06:19.902Z",
+ "doneReason": "Fase 6 terminada; espero la orden continúa."
+}

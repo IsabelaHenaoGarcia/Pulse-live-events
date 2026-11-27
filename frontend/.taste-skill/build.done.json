@@ -1,0 +1,11 @@
+{
+ "page": null,
+ "url": "http://127.0.0.1:5174/",
+ "root": null,
+ "kind": "software",
+ "category": "Plataforma de eventos en vivo",
+ "primary": "Continuar al checkout",
+ "rounds": 3,
+ "start": "2026-11-23T17:47:28.074Z",
+ "by": "gate.mjs --start"
+}

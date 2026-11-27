@@ -1,0 +1,60 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-pulse}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-pulse_dev_password}
+      POSTGRES_DB: ${POSTGRES_DB:-pulse}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - pulse_postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-pulse} -d ${POSTGRES_DB:-pulse}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "${REDIS_PORT:-6379}:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+  backend:
+    build:
+      context: ./backend
+    environment:
+      DATABASE_URL: ${DATABASE_URL:-postgresql://pulse:pulse_dev_password@postgres:5432/pulse}
+      REDIS_URL: ${REDIS_URL:-redis://redis:6379}
+      JWT_SECRET: ${JWT_SECRET:-replace_with_a_long_random_secret}
+      QR_SECRET: ${QR_SECRET:-replace_with_another_long_random_secret}
+      STRIPE_SECRET_KEY: ${STRIPE_SECRET_KEY:-}
+      PAYMENT_MODE: ${PAYMENT_MODE:-mock}
+      SEAT_HOLD_TTL_MS: ${SEAT_HOLD_TTL_MS:-300000}
+      MAX_PRICE_MULTIPLIER: ${MAX_PRICE_MULTIPLIER:-2}
+      FULL_DEMAND_INCREASE: ${FULL_DEMAND_INCREASE:-1}
+      BASE_PRICE_GENERAL: ${BASE_PRICE_GENERAL:-100}
+      BASE_PRICE_VIP: ${BASE_PRICE_VIP:-250}
+      BASE_PRICE_BOX: ${BASE_PRICE_BOX:-500}
+      PORT: 3000
+    ports:
+      - "${BACKEND_PORT:-3000}:3000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+  frontend:
+    build:
+      context: ./frontend
+    environment:
+      VITE_API_URL: http://localhost:${BACKEND_PORT:-3000}
+    ports:
+      - "${FRONTEND_PORT:-5173}:5173"
+    depends_on:
+      - backend
+volumes:
+  pulse_postgres_data:

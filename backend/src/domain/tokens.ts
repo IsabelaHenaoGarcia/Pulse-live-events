@@ -1,0 +1,23 @@
+// Tokens de inyección; permiten conectar interfaces de dominio con adaptadores externos.
+export const DOMAIN_TOKENS = {
+  seatRepository: Symbol.for('PULSE_SEAT_REPOSITORY'),
+  orderRepository: Symbol.for('PULSE_ORDER_REPOSITORY'),
+  eventRepository: Symbol.for('PULSE_EVENT_REPOSITORY'),
+  userRepository: Symbol.for('PULSE_USER_REPOSITORY'),
+  seatHoldStore: Symbol.for('PULSE_SEAT_HOLD_STORE'),
+  pricingStrategy: Symbol.for('PULSE_PRICING_STRATEGY'),
+  defaultDiscount: Symbol.for('PULSE_DEFAULT_DISCOUNT'),
+  couponDiscounts: Symbol.for('PULSE_COUPON_DISCOUNTS'),
+  basePrices: Symbol.for('PULSE_BASE_PRICES'),
+  jwtSecret: Symbol.for('PULSE_JWT_SECRET'),
+  qrSecret: Symbol.for('PULSE_QR_SECRET'),
+  seatHoldTtl: Symbol.for('PULSE_SEAT_HOLD_TTL'),
+  salesMetricsObserver: Symbol.for('PULSE_SALES_METRICS_OBSERVER'),
+  paymentGateway: Symbol.for('PULSE_PAYMENT_GATEWAY'),
+  stripeClient: Symbol.for('PULSE_STRIPE_CLIENT'),
+  paymentMode: Symbol.for('PULSE_PAYMENT_MODE'),
+  idempotencyStore: Symbol.for('PULSE_IDEMPOTENCY_STORE'),
+  demandSnapshot: Symbol.for('PULSE_DEMAND_SNAPSHOT'),
+  stripeSecretKey: Symbol.for('PULSE_STRIPE_SECRET_KEY'),
+  ticketFactories: Symbol.for('PULSE_TICKET_FACTORIES'),
+};
